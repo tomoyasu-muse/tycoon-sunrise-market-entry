@@ -1,3 +1,12 @@
+// Sunrise Market Tycoon — build entrypoint for best-tycoon-game-20261203-0400.
+// This file hands the finished game to make.fun: it copies the playable
+// game/ folder and the screenshots/ renders beside it into the output
+// directory and writes the dossier.json summary the judge reads.
+// The game itself lives under game/: a twelve-plot seaside market where
+// the player builds shops, hires clerks and hawkers, serves customers
+// for thirty days, and finishes on a profit screen that ranks the
+// market's fortune. Nothing here fetches anything from the network;
+// the whole entry is static files plus this dossier.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
